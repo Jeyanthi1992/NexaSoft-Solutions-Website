@@ -1,0 +1,200 @@
+/* ================= GENERAL ================= */
+
+body {
+    font-family: Arial, sans-serif;
+    color: #222;
+    margin: 0;
+}
+
+
+/* ================= NAVBAR ================= */
+
+/* Navbar */
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar-brand {
+    font-size: 24px;
+    letter-spacing: 0.5px;
+}
+
+.nav-link {
+    margin-left: 15px;
+}
+
+
+/* ================= HERO ================= */
+
+.hero {
+    min-height: 520px;
+    display: flex;
+    align-items: center;
+    background: linear-gradient(
+        135deg,
+        #0d6efd,
+        #084298
+    ) !important;
+}
+
+.hero h1 {
+    font-size: 52px;
+}
+
+.hero p {
+    max-width: 700px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+
+/* ================= BUTTON ================= */
+
+.btn {
+    border-radius: 6px;
+    padding: 10px 24px;
+}
+
+
+/* ================= SECTIONS ================= */
+
+section {
+    scroll-margin-top: 80px;
+}
+
+section h2 {
+    font-size: 34px;
+}
+
+
+/* ================= ABOUT ================= */
+
+#about h3 {
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+#about p {
+    line-height: 1.8;
+}
+
+
+/* ================= SERVICES ================= */
+
+.service-card {
+    border: none;
+    border-radius: 10px;
+    transition: all 0.3s ease;
+}
+
+.service-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12) !important;
+}
+
+.service-card h4 {
+    margin-bottom: 15px;
+}
+
+.service-card p {
+    color: #666;
+    line-height: 1.7;
+}
+
+
+/* ================= WHY CHOOSE US ================= */
+
+#about,
+#services {
+    padding-top: 80px !important;
+    padding-bottom: 80px !important;
+}
+
+
+/* ================= CONTACT ================= */
+
+#contact {
+    padding-top: 80px !important;
+    padding-bottom: 80px !important;
+}
+
+
+/* ================= FOOTER ================= */
+
+footer {
+    background: #111 !important;
+}
+
+footer p {
+    margin-bottom: 5px;
+}
+
+
+/* ================= MOBILE ================= */
+
+@media (max-width: 768px) {
+
+    .hero {
+        min-height: 450px;
+        padding: 60px 20px;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .hero p {
+        font-size: 17px;
+    }
+
+    .navbar-brand {
+        font-size: 20px;
+    }
+
+    .nav-link {
+        margin-left: 0;
+        padding: 8px 0;
+    }
+
+    section h2 {
+        font-size: 28px;
+    }
+
+}
+
+.hero-section {
+    padding: 100px 0;
+    background: linear-gradient(135deg, #0d6efd, #212529);
+}
+
+.hero-box {
+    background: rgba(255,255,255,0.12);
+    padding: 40px;
+    border-radius: 15px;
+    backdrop-filter: blur(5px);
+}
+
+.hero-box p {
+    margin-bottom: 10px;
+}
+
+/* About Section */
+
+#about h3 {
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+#about p {
+    line-height: 1.8;
+}
+
+#about .bg-light {
+    transition: 0.3s ease;
+}
+
+#about .bg-light:hover {
+    transform: translateY(-5px);
+}
